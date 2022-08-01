@@ -9,7 +9,7 @@ Bluetooth-DMM-For-Windows is highly configurable.
 Here are a little Overview:
 
 # Main Menue
-* Connect to device
+* [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
 * Data Chart (activated ✔)
 * Analog Display (activated ✔)
 * Always on Top (activated ✔)
