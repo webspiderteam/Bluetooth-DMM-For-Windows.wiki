@@ -8,23 +8,21 @@ The are original Software packages available for iOS (e-Bull) and Android (BT-DM
 Bluetooth-DMM-For-Windows is highly configurable.
 Here are a little Overview:
 
-# Basic Settings 
+* Basic Settings 
 * select device
-    * rename device
-
+* rename device
 * configure views
-    * Standard View
-    * analog scale
-    * chart
-        * reset view
-        * zoom and fit data
-        * import data
-            *  .dcd (internal graphical chart)
-        * export data
-            * .dcd (internal graphical chart)
-            *  .csv
-                * Format: Time,CurrentType,Value,Symbol
-                * Coding: (UTF8, Seprator = ",")
+* Standard View
+* analog scale
+* chart
+* reset view
+* zoom and fit data
+* import data
+*  .dcd (internal graphical chart)
+* export-formats
+* cdv-export .csv
+* csv-format: Time,CurrentType,Value,Symbol
+* csv-Coding: (UTF8, Seprator = ",")
 
 
 
