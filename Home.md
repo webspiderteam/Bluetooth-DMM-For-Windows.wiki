@@ -11,7 +11,7 @@ Here are a little Overview:
 # Main Menue
 * [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
 * [Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart) (activated ✔)
-* [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)(activated ✔)
+* [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog) (activated ✔)
 * Always on Top (activated ✔)
 * [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
 * Maker and Versions-Number
