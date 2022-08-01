@@ -64,10 +64,11 @@ Here are a little Overview:
 <img width="202" alt="image" src="https://user-images.githubusercontent.com/12202733/182229489-0a023340-0317-41fb-8ab2-ec0fdb3ba0e8.png">
 
 * Reset view
-* Zoom and fit data
-* Import data
+* Zoom and Fit Data
+* Clear Chart
+* Import Data
   * .dcd (internal graphical chart)
-* Export data
+* Export Data
   * .dcd (internal graphical chart)
   *  .csv
     * Format: Time,CurrentType,Value,Symbol
