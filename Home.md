@@ -49,26 +49,27 @@ Here are a little Overview:
   * Disable timeout on BT-DMM's
 
 # Basic Settings 
-* connect to device
-    * rename device ( -> settings/manage known devices)
-(activated ✔)
 
-* configure views
-    * [Standard view](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
-    * [Standard view with Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
-    * [Standard view with analog bargraph](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
-    * [Standard view with analog bargraph and chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
+## connect to device
+* connect to device 
+  * rename device ( -> settings/manage known devices)
 
-* configure data chart and data-export
-    * Reset view
-    * Zoom and fit data
-    * Import data
-       *  .dcd (internal graphical chart)
-    * Export data
-       * .dcd (internal graphical chart)
-       *  .csv
-          * Format: Time,CurrentType,Value,Symbol
-          * Coding: (UTF8, Seprator = ",")
+## configure views
+* [Standard view](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
+* [Standard view with Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
+* [Standard view with analog bargraph](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
+* [Standard view with analog bargraph and chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
+
+## configure data chart and data-export
+* Reset view
+* Zoom and fit data
+* Import data
+  *  .dcd (internal graphical chart)
+* Export data
+  * .dcd (internal graphical chart)
+  *  .csv
+    * Format: Time,CurrentType,Value,Symbol
+    * Coding: (UTF8, Seprator = ",")
     
 
 
