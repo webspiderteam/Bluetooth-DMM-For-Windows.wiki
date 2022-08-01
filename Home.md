@@ -22,24 +22,7 @@ Here are a little Overview:
 |<img width="280" alt="image" src="https://user-images.githubusercontent.com/12202733/182205880-bbb98820-a51b-4bae-b033-50305b900597.png"> |[About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)|
 |<img width="280" alt="image" src="https://user-images.githubusercontent.com/12202733/182205952-79a11c5c-1f00-44ac-886b-e797be4471e9.png">| Maker and Versions-Number |
 
-# Basic Settings 
-* connect to device
-    * rename device ( -> settings/manage known devices)
-(activated ✔)
 
-* configure views
-    * Standard View (activated ✔)
-    * Analog scale (activated ✔)
-    * Data chart
-        * Reset view
-        * Zoom and fit data
-        * Import data
-            *  .dcd (internal graphical chart)
-        * Export data
-            * .dcd (internal graphical chart)
-            *  .csv
-                * Format: Time,CurrentType,Value,Symbol
-                * Coding: (UTF8, Seprator = ",")
 
 # Settings Menu ⚙
 
@@ -64,6 +47,25 @@ Here are a little Overview:
 
 # Help
   * Disable timeout on BT-DMM's
+
+# Basic Settings 
+* connect to device
+    * rename device ( -> settings/manage known devices)
+(activated ✔)
+
+* configure views
+    * Standard View (activated ✔)
+    * Analog scale (activated ✔)
+    * Data chart
+        * Reset view
+        * Zoom and fit data
+        * Import data
+            *  .dcd (internal graphical chart)
+        * Export data
+            * .dcd (internal graphical chart)
+            *  .csv
+                * Format: Time,CurrentType,Value,Symbol
+                * Coding: (UTF8, Seprator = ",")
     
 
 
