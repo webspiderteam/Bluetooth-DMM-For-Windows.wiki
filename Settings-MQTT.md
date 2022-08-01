@@ -12,7 +12,8 @@
 |Current:|""|
 
 
-Dataformat: JSON Key:Value pairs 
+Dataformat: JSON Key:Value pairs
+
 `{ Time: "8/1/2022 9:36:41 PM", Device: "Aneng V05B", Value: "  25", Range: "°C", Current: "" }`
 
 Timestamp note: the format of the timestamp corresponds to the language selection
