@@ -26,18 +26,19 @@ Here are a little Overview:
 
 * configure views
     * Standard View (activated ✔)
-    * analog scale (activated ✔)
-    * chart
-        * reset view
-        * zoom and fit data
-        * import data
+    * Analog scale (activated ✔)
+    * Data chart
+        * Reset view
+        * Zoom and fit data
+        * Import data
             *  .dcd (internal graphical chart)
-        * export data
+        * Export data
             * .dcd (internal graphical chart)
             *  .csv
                 * Format: Time,CurrentType,Value,Symbol
                 * Coding: (UTF8, Seprator = ",")
-# settings menu ⚙
+
+# Settings menu ⚙
 * Language (preselected by system-language, changeable)
 * Startup settings
   * Auto connect known devices
@@ -55,6 +56,9 @@ Here are a little Overview:
   * Enable MQTT client
     * MQTT settings
 
+# Help
+  * Disable Timeout on BT-DMM's
+    
 
 
 
