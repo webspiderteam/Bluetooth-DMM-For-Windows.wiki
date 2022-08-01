@@ -42,9 +42,6 @@ Here are a little Overview:
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213603-fc32c093-a79f-4676-91f0-c8ed2765df0c.png">|Enable configured MQTT client (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">|[MQTT setting dialog](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)|
 
-# Help
-  * Disable timeout on BT-DMM's
-
 # Basic Settings 
 
 ## Connect to device
@@ -71,6 +68,10 @@ Here are a little Overview:
     * Format: Time,CurrentType,Value,Symbol
     * Coding: UTF8, Seperator = ","
     
+# Help
+  * Disable timeout on BT-DMM's
+  * ...
+
 
 
 
