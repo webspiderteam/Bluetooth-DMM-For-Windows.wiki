@@ -11,8 +11,9 @@ Here are a little Overview:
 
 # Main Menue
 
-| <img width="283" alt="image" src="https://user-images.githubusercontent.com/12202733/182206099-95e1bdb6-ccac-48f5-aa45-85bc98fb0516.png"> | [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker) (?) |
+|Picture|Description|
 |--|--|
+| <img width="283" alt="image" src="https://user-images.githubusercontent.com/12202733/182206099-95e1bdb6-ccac-48f5-aa45-85bc98fb0516.png"> | [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker) (?) |
 | <img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205680-2afc1efb-a7b6-429c-bf0a-0b2199209856.png"> | [Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart) (activated ✔) |
 |<img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205762-fd8ac888-3108-48c2-9bf1-120d07f98844.png"> | [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog) (activated ✔) |
 |<img width="279" alt="image" src="https://user-images.githubusercontent.com/12202733/182205818-6d1c3c52-e7fa-46a1-9741-93fedab0e8a8.png">| Always on Top (activated ✔) |
@@ -55,6 +56,23 @@ Here are a little Overview:
   * Run on windows startup
   * Enable MQTT client
     * MQTT settings
+
+|Picture|Description|
+|--|--|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182211685-8a33cfae-e1a2-41e5-8bda-34667fc2da75.png">| Language (preselected by system-language, changeable) |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182211888-cc284d13-16da-4f6a-8612-1d98eb185624.png">|Auto connect to known devices on startup|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212564-60f8cb57-8c42-44eb-8b05-c28853d4d329.png">| |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212624-a272f059-fa93-481b-b4e2-ef3468ac9e18.png">| |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212680-dcae444c-c08f-4bca-8b39-2e2c790e9755.png">| |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212800-d5c703dd-53e6-4b48-8cc3-9228f78f0304.png">| |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213086-2a89093f-0560-4754-9c69-e64c0ca84f77.png">| |
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213152-0297ed4c-3792-4414-b9ee-8cccd1262349.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213214-d4a74013-cf10-4b4e-ba90-a432a8f7cd32.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213250-5e1d82d9-eeed-4d52-b561-7676ad633028.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213326-92f6a9b7-5145-488b-9d8a-5d43862d9dc1.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213502-99f27809-d590-4bf6-b95f-71160f4c5de2.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213603-fc32c093-a79f-4676-91f0-c8ed2765df0c.png">||
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">||
 
 # Help
   * Disable Timeout on BT-DMM's
