@@ -51,6 +51,7 @@ Here are a little Overview:
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212680-dcae444c-c08f-4bca-8b39-2e2c790e9755.png">|Start program with activated chart (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212800-d5c703dd-53e6-4b48-8cc3-9228f78f0304.png">|Show Program always on top (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213086-2a89093f-0560-4754-9c69-e64c0ca84f77.png">|Start program with activated analog display (activated with ✔)|
+|<img width="597" alt="image" src="https://user-images.githubusercontent.com/12202733/182219597-a342901e-9bc5-4884-a5d7-26706b1910b2.png">| Save window-position (activated with ✔) |
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213152-0297ed4c-3792-4414-b9ee-8cccd1262349.png">| |
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213214-d4a74013-cf10-4b4e-ba90-a432a8f7cd32.png">|Generates a file in working directory for debuging (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213250-5e1d82d9-eeed-4d52-b561-7676ad633028.png">|Auto reconnect (activated with ✔)|
