@@ -1,5 +1,5 @@
 # About
-* Programmname
+* Programname
 * Creator
 * Version
 * Github-Link
