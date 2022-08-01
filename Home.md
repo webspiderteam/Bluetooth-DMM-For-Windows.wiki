@@ -67,12 +67,12 @@ Here are a little Overview:
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212800-d5c703dd-53e6-4b48-8cc3-9228f78f0304.png">|c |
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213086-2a89093f-0560-4754-9c69-e64c0ca84f77.png">|d |
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213152-0297ed4c-3792-4414-b9ee-8cccd1262349.png">|e|
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213214-d4a74013-cf10-4b4e-ba90-a432a8f7cd32.png">|f|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213214-d4a74013-cf10-4b4e-ba90-a432a8f7cd32.png">|Generates a file in working directory for debuging|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213250-5e1d82d9-eeed-4d52-b561-7676ad633028.png">|g|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213326-92f6a9b7-5145-488b-9d8a-5d43862d9dc1.png">|h|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213502-99f27809-d590-4bf6-b95f-71160f4c5de2.png">|i|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213603-fc32c093-a79f-4676-91f0-c8ed2765df0c.png">|j|
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">|k|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">|MQTT|
 
 # Help
   * Disable Timeout on BT-DMM's
