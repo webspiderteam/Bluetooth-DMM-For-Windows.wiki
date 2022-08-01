@@ -8,15 +8,24 @@ The are original Software packages available for iOS (e-Bull) and Android (BT-DM
 Bluetooth-DMM-For-Windows is highly configurable.
 Here are a little Overview:
 
+# Main Menue
+* Connect to device
+* Data Chart (activated ✔)
+* Analog Display (activated ✔)
+* Always on Top (activated ✔)
+* About
+* Maker and Versions-Number
+
+
 # Basic Settings 
 * select device
 <img width="237" alt="image" src="https://user-images.githubusercontent.com/12202733/182188138-afeb21ae-97a2-473d-bb78-5724b19873fa.png">
-
-    * rename device
+    * rename device (settings/manage known devices)
+(activated ✔)
 
 * configure views
-    * Standard View
-    * analog scale
+    * Standard View (activated ✔)
+    * analog scale (activated ✔)
     * chart
         * reset view
         * zoom and fit data
@@ -27,13 +36,14 @@ Here are a little Overview:
             *  .csv
                 * Format: Time,CurrentType,Value,Symbol
                 * Coding: (UTF8, Seprator = ",")
-# settings menu
-* language (preselected by system-language, changeable)
+# settings menu ⚙
+* Language (preselected by system-language, changeable)
 * Startup settings
   * Auto connect known devices
+    * Manage known devices
   * Ask before connect
   * Open data Chart on start up
-  * always on top
+  * Always on top
   * Open Analog Display on start up
   * Save Window Position and size
 * Advanced Settings
@@ -41,7 +51,7 @@ Here are a little Overview:
   * Auto reconnect
   * Minimize to tray
   * Run on windows startup
-  * enable MQTT client
+  * Enable MQTT client
     * MQTT settings
 
 
