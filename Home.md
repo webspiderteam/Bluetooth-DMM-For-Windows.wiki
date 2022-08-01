@@ -1,6 +1,6 @@
 `On Going`
 
-[MQTT Setting Dialog](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)Welcome to the Bluetooth-DMM-For-Windows Wiki!
+Welcome to the Bluetooth-DMM-For-Windows Wiki!
 
 # What is Bluetooth-DMM-For-Windows?
 
