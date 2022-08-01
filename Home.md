@@ -11,7 +11,7 @@ Here are a little Overview:
 
 # Main Menue
 
-| <img width="283" alt="image" src="https://user-images.githubusercontent.com/12202733/182206099-95e1bdb6-ccac-48f5-aa45-85bc98fb0516.png"> | [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker) |
+| <img width="283" alt="image" src="https://user-images.githubusercontent.com/12202733/182206099-95e1bdb6-ccac-48f5-aa45-85bc98fb0516.png"> | [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker) (?) |
 |--|--|
 | <img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205680-2afc1efb-a7b6-429c-bf0a-0b2199209856.png"> | [Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart) (activated ✔) |
 |<img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205762-fd8ac888-3108-48c2-9bf1-120d07f98844.png"> | [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog) (activated ✔) |
