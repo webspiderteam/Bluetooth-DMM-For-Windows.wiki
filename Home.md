@@ -20,9 +20,8 @@ Here are a little Overview:
 |<img width="280" alt="image" src="https://user-images.githubusercontent.com/12202733/182205952-79a11c5c-1f00-44ac-886b-e797be4471e9.png">| Maker and Versions-Number |
 
 # Basic Settings 
-* select device
-
-    * rename device (settings/manage known devices)
+* connect to device
+    * rename device ( -> settings/manage known devices)
 (activated ✔)
 
 * configure views
