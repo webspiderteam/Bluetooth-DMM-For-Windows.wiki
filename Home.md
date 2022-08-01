@@ -39,23 +39,7 @@ Here are a little Overview:
                 * Format: Time,CurrentType,Value,Symbol
                 * Coding: (UTF8, Seprator = ",")
 
-# Settings menu ⚙
-* Language (preselected by system-language, changeable)
-* Startup settings
-  * Auto connect known devices
-    * Manage known devices
-  * Ask before connect
-  * Open data Chart on start up
-  * Always on top
-  * Open Analog Display on start up
-  * Save Window Position and size
-* Advanced Settings
-  * Log raw data
-  * Auto reconnect
-  * Minimize to tray
-  * Run on windows startup
-  * Enable MQTT client
-    * MQTT settings
+# Settings Menu ⚙
 
 |Picture|Description|
 |--|--|
@@ -76,7 +60,7 @@ Here are a little Overview:
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">|[MQTT setting dialog](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)|
 
 # Help
-  * Disable Timeout on BT-DMM's
+  * Disable timeout on BT-DMM's
     
 
 
