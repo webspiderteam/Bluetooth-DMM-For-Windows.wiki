@@ -10,16 +10,26 @@ Here are a little Overview:
 
 # Main Menue
 * [Connect to device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
-* [Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart) (activated ✔)
-* [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog) (activated ✔)
-* Always on Top (activated ✔)
-* [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
-* Maker and Versions-Number
+<img width="283" alt="image" src="https://user-images.githubusercontent.com/12202733/182206099-95e1bdb6-ccac-48f5-aa45-85bc98fb0516.png">
 
+* [Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart) (activated ✔)
+<img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205680-2afc1efb-a7b6-429c-bf0a-0b2199209856.png">
+
+* [Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog) (activated ✔)
+<img width="282" alt="image" src="https://user-images.githubusercontent.com/12202733/182205762-fd8ac888-3108-48c2-9bf1-120d07f98844.png">
+
+* Always on Top (activated ✔)
+<img width="279" alt="image" src="https://user-images.githubusercontent.com/12202733/182205818-6d1c3c52-e7fa-46a1-9741-93fedab0e8a8.png">
+
+* [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
+<img width="280" alt="image" src="https://user-images.githubusercontent.com/12202733/182205880-bbb98820-a51b-4bae-b033-50305b900597.png">
+
+* Maker and Versions-Number
+<img width="280" alt="image" src="https://user-images.githubusercontent.com/12202733/182205952-79a11c5c-1f00-44ac-886b-e797be4471e9.png">
 
 # Basic Settings 
 * select device
-<img width="237" alt="image" src="https://user-images.githubusercontent.com/12202733/182188138-afeb21ae-97a2-473d-bb78-5724b19873fa.png">
+
     * rename device (settings/manage known devices)
 (activated ✔)
 
