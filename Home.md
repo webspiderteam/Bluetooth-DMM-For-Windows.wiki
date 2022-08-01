@@ -13,7 +13,7 @@ Here are a little Overview:
 * Data Chart (activated ✔)
 * Analog Display (activated ✔)
 * Always on Top (activated ✔)
-* About
+* [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
 * Maker and Versions-Number
 
 
