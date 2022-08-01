@@ -60,7 +60,7 @@ Here are a little Overview:
 |Picture|Description|
 |--|--|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182211685-8a33cfae-e1a2-41e5-8bda-34667fc2da75.png">| Language (preselected by system-language, changeable) |
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182211888-cc284d13-16da-4f6a-8612-1d98eb185624.png">|Auto connect to known devices on startup (activated ✔)|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182211888-cc284d13-16da-4f6a-8612-1d98eb185624.png">|Auto connect to known devices on startup (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212564-60f8cb57-8c42-44eb-8b05-c28853d4d329.png">| [Manage-Known-Devices](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212624-a272f059-fa93-481b-b4e2-ef3468ac9e18.png">|a |
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182212680-dcae444c-c08f-4bca-8b39-2e2c790e9755.png">|b|
@@ -69,9 +69,9 @@ Here are a little Overview:
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213152-0297ed4c-3792-4414-b9ee-8cccd1262349.png">|e|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213214-d4a74013-cf10-4b4e-ba90-a432a8f7cd32.png">|Generates a file in working directory for debuging|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213250-5e1d82d9-eeed-4d52-b561-7676ad633028.png">|g|
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213326-92f6a9b7-5145-488b-9d8a-5d43862d9dc1.png">|h|
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213502-99f27809-d590-4bf6-b95f-71160f4c5de2.png">|i|
-|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213603-fc32c093-a79f-4676-91f0-c8ed2765df0c.png">|Enable configured MQTT client (activated ✔)|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213326-92f6a9b7-5145-488b-9d8a-5d43862d9dc1.png">|always Minimize to tray (activated with ✔)|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213502-99f27809-d590-4bf6-b95f-71160f4c5de2.png">|Run program on windows start (activated with ✔)|
+|<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213603-fc32c093-a79f-4676-91f0-c8ed2765df0c.png">|Enable configured MQTT client (activated with ✔)|
 |<img width="596" alt="image" src="https://user-images.githubusercontent.com/12202733/182213660-c9028196-3b9a-4531-8b86-d577245df57b.png">|[MQTT setting dialog](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)|
 
 # Help
