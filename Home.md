@@ -59,17 +59,16 @@ Here are a little Overview:
     * [Standard view with analog bargraph](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
     * [Standard view with analog bargraph and chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
 
-    * Analog scale (activated ✔)
-    * Data chart
-        * Reset view
-        * Zoom and fit data
-        * Import data
-            *  .dcd (internal graphical chart)
-        * Export data
-            * .dcd (internal graphical chart)
-            *  .csv
-                * Format: Time,CurrentType,Value,Symbol
-                * Coding: (UTF8, Seprator = ",")
+* configure data chart and data-export
+    * Reset view
+    * Zoom and fit data
+    * Import data
+       *  .dcd (internal graphical chart)
+    * Export data
+       * .dcd (internal graphical chart)
+       *  .csv
+          * Format: Time,CurrentType,Value,Symbol
+          * Coding: (UTF8, Seprator = ",")
     
 
 
