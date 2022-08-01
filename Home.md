@@ -54,10 +54,11 @@ Here are a little Overview:
 (activated ✔)
 
 * configure views
-    * [Standard view](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view) (activated with ✔)
-    * [Standard-View with Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
+    * [Standard view](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
+    * [Standard view with Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
     * [Standard view with analog bargraph](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
-    * [Sandartd view with bargraph and chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
+    * [Standard view with analog bargraph and chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
+
     * Analog scale (activated ✔)
     * Data chart
         * Reset view
