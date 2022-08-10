@@ -1,6 +1,7 @@
 # Settings MQTT
-<img width="528" alt="image" src="https://user-images.githubusercontent.com/12202733/182209622-204ec0fd-6187-4311-ac72-bea74a60a8f7.png">
+Basic MQTT client settings. You can set broker adress, port, SSL Encryption and other settings in here.
 
+![MQTT Settings](https://user-images.githubusercontent.com/85828505/183925542-5ea1eb78-cb96-43e6-a584-139faa35528b.png)
 
 1.MQTT Export over MQTT  (first test implementation 01-08-2022)
 |Key|Value|
@@ -11,11 +12,14 @@
 |Range:|"°C"|
 |Current:|""|
 
+Also you can select available datas for sending from app and data you can rearrange data order from Values button.
+
+![MQTT Datas](https://user-images.githubusercontent.com/85828505/183925788-356c7b05-3bbb-4e02-aad4-b7be5879803b.png)
 
 Dataformat: JSON Key:Value pairs
 
 `{ Time: "8/1/2022 9:36:41 PM", Device: "Aneng V05B", Value: "  25", Range: "°C", Current: "" }`
 
-Timestamp note: the format of the timestamp corresponds to the language selection
+Note: the format of the values are in international format.
 
-[back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki)
+[Back to Main Page](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki)
