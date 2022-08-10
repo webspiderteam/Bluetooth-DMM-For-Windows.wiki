@@ -1,5 +1,7 @@
 #  Manage Known Devices
 
+List of devices that app recognizes. You can manage your devices from here like renaming (Only effects in app) or removing. New name will shown on Main window and device picker also in MQTT datas. 
+
 Multimeter before renaming
 Generic name
 <img width="780" alt="image" src="https://user-images.githubusercontent.com/12202733/182210515-6089163e-9309-41cb-9795-2561dae20693.png">
