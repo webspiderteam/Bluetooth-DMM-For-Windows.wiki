@@ -1,5 +1,6 @@
 # App Menu 
 Menu has basic actions like connecting device, changing view of app and settings e.g.
+
 <img width="286" alt="image" src="https://user-images.githubusercontent.com/12202733/182187902-80635627-1c2a-43e6-bd7e-64e651bce204.png">
 
 App also has multilanguage support. 
