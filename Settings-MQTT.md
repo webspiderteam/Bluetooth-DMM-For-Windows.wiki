@@ -3,7 +3,7 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 
 ![MQTT Settings](https://user-images.githubusercontent.com/85828505/183925542-5ea1eb78-cb96-43e6-a584-139faa35528b.png)
 
-1. Logadata over MQTT  (implementation 12-08-2022)
+1. Logdata over MQTT  (implementation 12-08-2022)
 
 |Key|Examp.Value|Values|
 |--|--|--|
@@ -16,9 +16,9 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 |BaseSym:|"Ω"|SI-Base Units: V, A, Ω, F, °C, °F|
 |Symbols:|""|AutoRange, BUZZ(er), DIODE, HV(HighVoltageArrow), INRUSH, MAX, MIN, REL, PEEK, TrueRMS|
 
-[]}
-Also you can select available datas for sending from app and <br>
-data you can data order rearange. <br>
+
+Also you can select available datas for sending from app <br>
+and you can data order rearange. <br>
 _Button "Values" _
 ![image](https://user-images.githubusercontent.com/12202733/184378132-95563efc-c672-4998-bfc6-04cc09c17844.png)
 
