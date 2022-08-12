@@ -27,7 +27,7 @@ Here are a little Overview:
   * Chart-Display
 * Export Data
   * Chart as DCD - File
-  * Measurement as CSV - File
+  * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
   * Measurement as MQTT - JSON
 * Import Data
   * Chart as DCD - File
@@ -89,7 +89,7 @@ Here are a little Overview:
   * .dcd (internal graphical chart)
 * Export Data
   * .dcd (internal graphical chart)
-  *  .csv
+  *  [.csv](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
     * Format: Time,CurrentType,Value,Symbol,BaseVal,BaseSym(values based on main range like V, Ohm, Farad)
     * Coding: UTF8, Seperator = ","
     
