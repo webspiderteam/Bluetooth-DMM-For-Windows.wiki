@@ -22,7 +22,7 @@ Here are a little Overview:
   * Use MQTT
   * Save Window-Position
 * Views
-  * Digital-Display
+  * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
   * Analog-Display
   * Chart-Display
 * Export Data
