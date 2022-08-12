@@ -23,7 +23,7 @@ Here are a little Overview:
   * Save Window-Position
 * Views
   * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
-  * Analog-Display
+  * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
   * Chart-Display
 * Export Data
   * Chart as DCD - File
