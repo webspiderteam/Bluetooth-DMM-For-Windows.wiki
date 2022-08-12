@@ -4,10 +4,13 @@ Welcome to the Bluetooth-DMM-For-Windows Wiki!
 
 # What is Bluetooth-DMM-For-Windows?
 
-It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DMM) additional with Windows.
-The are official Software packages available for iOS (e-Bull) and Android (BT-DMM).
+It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DMM)<br> additional to the are official Software packages.
 
-Bluetooth-DMM-For-Windows is highly configurable.
+|WINDOWS|ANDROID|iOS|
+|--|--|--|
+|Bluetooth-DMM-For-Windows|BT-DMM|e-Bull|
+
+## Bluetooth-DMM-For-Windows is highly configurable.<br>
 Here are a little Overview:
 
 # Main Menu
