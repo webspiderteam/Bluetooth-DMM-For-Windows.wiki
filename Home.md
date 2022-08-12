@@ -28,7 +28,7 @@ Here are a little Overview:
 * Export Data
   * Chart as DCD - File
   * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
-  * Measurement as MQTT - JSON
+  * Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
 * Import Data
   * Chart as DCD - File
 
