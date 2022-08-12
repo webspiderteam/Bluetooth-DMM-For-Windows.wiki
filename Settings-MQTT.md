@@ -4,6 +4,7 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 ![MQTT Settings](https://user-images.githubusercontent.com/85828505/183925542-5ea1eb78-cb96-43e6-a584-139faa35528b.png)
 
 1. Logadata over MQTT  (implementation 12-08-2022)
+
 |Key|Examp.Value|Values|
 |--|--|--|
 |Time:|"8/1/2022 9:36:41"|--|
@@ -12,7 +13,7 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 |Range:|"MΩ"|mV, V, µA, mA, A, Ω, kΩ, MΩ, nF, µF, mF , Hz, kHz, MHz, °C, °F|
 |Current:|""|null, AC, DC|
 |BaseValue(double):|"11560000"|Numbers|
-|BaseSym:|"Ω"|V, A, Ω, F, °C, °F|
+|BaseSym:|"Ω"|SI-Base Units: V, A, Ω, F, °C, °F|
 |Symbols:|""|AutoRange, BUZZ(er), DIODE, HV(HighVoltageArrow), INRUSH, MAX, MIN, REL, PEEK, TrueRMS|
 
 []}
