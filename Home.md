@@ -13,6 +13,28 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 ## Bluetooth-DMM-For-Windows is highly configurable.<br>
 Here are a little Overview:
 
+* Multiple Languages, first based on Windows System-Language
+* Presets for
+  * Autostart
+  * Auto-Connect
+  * Minimize to Tray
+  * App allways on Top
+  * Use MQTT
+  * Save Window-Position
+* Views
+  * Digital-Display
+  * Analog-Display
+  * Chart-Display
+* Export Data
+  * Chart as DCD - File
+  * Measurement as CSV - File
+  * Measurement as MQTT - JSON
+* Import Data
+  * Chart as DCD - File
+
+  
+
+
 # Main Menu
 
 |Picture|Description|
