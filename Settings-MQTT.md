@@ -3,22 +3,30 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 
 ![MQTT Settings](https://user-images.githubusercontent.com/85828505/183925542-5ea1eb78-cb96-43e6-a584-139faa35528b.png)
 
-1.MQTT Export over MQTT  (first test implementation 01-08-2022)
-|Key|Value|
-|--|--|
-|Time:|"8/1/2022 9:36:41 PM"|
-|Device:|"Aneng V05B"|
-|Value:|"  25"|
-|Range:|"°C"|
-|Current:|""|
+1.Logadata over MQTT  (implementation 12-08-2022)
+|Key|Examp.Value|Values|
+|--|--|--|
+|Time:|"8/1/2022 9:36:41"|--|
+|Device:|"Aneng V05B"|DeviceName, myDeviceName|
+|Value(string):|"11.56"|Numbers, "Auto", ".OL", "EF"|
+|Range:|"MΩ"|mV, V, µA, mA, A, Ω, kΩ, MΩ, nF, µF, mF , Hz, kHz, MHz, °C, °F|
+|Current:|""|null, AC, DC|
+|BaseValue(double):|"11560000"|Numbers|
+|BaseSym:|"Ω"|V, A, Ω, F, °C, °F|
+|Symbols:|""|AutoRange, BUZZ(er), DIODE, HV(HighVoltageArrow, INRUSH, MAX, MIN, REL, PEEK, TrueRMS)|
 
-Also you can select available datas for sending from app and data you can rearrange data order from Values button.
+[]}
+Also you can select available datas for sending from app and <br>
+data you can data order rearange. <br>
+_Button "Values" _
+![image](https://user-images.githubusercontent.com/12202733/184378132-95563efc-c672-4998-bfc6-04cc09c17844.png)
 
-![MQTT Datas](https://user-images.githubusercontent.com/85828505/183925788-356c7b05-3bbb-4e02-aad4-b7be5879803b.png)
+![image](https://user-images.githubusercontent.com/12202733/184377621-22334788-389a-46e8-b1a0-c73bc9008f13.png)
+
 
 Dataformat: JSON Key:Value pairs
 
-`{ Time: "8/1/2022 9:36:41 PM", Device: "Aneng V05B", Value: "  25", Range: "°C", Current: "" }`
+`{"Time":"08/12/2022 16:54:11","Device":"BTDMM118","ValueS":"11.57","ValueF":11.57,"Range":"MΩ","Current":"","BaseVal":11570000,"BaseSym":"Ω","Symbols":[]}`
 
 Note: the format of the values are in international format.
 
