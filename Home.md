@@ -24,7 +24,8 @@ Here are a little Overview:
 * Views
   * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
   * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
-  * Chart-Display
+  * Chart-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
+  * Digital & Analog & Chart [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
 * Export Data
   * Chart as DCD - File
   * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
