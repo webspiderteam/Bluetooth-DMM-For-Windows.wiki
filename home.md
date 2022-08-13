@@ -46,6 +46,11 @@ Here are a little Overview:
 
 
 ***
+# Main Menue Structure V1.18
+
+<img width="1024" alt="image" src="https://user-images.githubusercontent.com/12202733/184498092-f76e329f-513e-4c6e-baca-784366ec031a.png">
+
+***
 
 # [Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) ≡
 * ## [Connect to Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
