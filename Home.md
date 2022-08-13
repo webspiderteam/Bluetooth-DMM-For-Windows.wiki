@@ -50,7 +50,10 @@ Here are a little Overview:
 ***
 
 # [Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) ≡
-  ## Connect to Device Menue
+  ## [Connect to Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
+  ## [View Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
+  ## [View Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
+  ## [View Always on Top](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
 # [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ⚙️
 # [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ![image](https://user-images.githubusercontent.com/12202733/184493028-671d6437-debe-4072-afed-8225eb3750ec.png)
 # [Manage Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices)
