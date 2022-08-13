@@ -13,4 +13,3 @@
       * ### [Values](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
 * ## [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
 
-***
