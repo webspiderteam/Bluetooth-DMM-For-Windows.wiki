@@ -2,7 +2,7 @@ Welcome to the Bluetooth-DMM-For-Windows Wiki!
 
 # What is Bluetooth-DMM-For-Windows?
 
-It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DMM)<br> additional to the are official Software packages.
+It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DMM)<br> additional to the  official Software packages.
 
 |WINDOWS|ANDROID|iOS|Python|
 |:--|:--|:--|:--|
