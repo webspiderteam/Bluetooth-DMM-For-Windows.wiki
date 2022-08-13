@@ -16,7 +16,7 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 
 Here are a little Overview:
 
-### Multiple Languages, first based on Windows System-Language
+### Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
 ### Presets for
 * Autostart
 * Auto-Connect
