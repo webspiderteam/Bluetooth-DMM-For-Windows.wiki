@@ -39,16 +39,19 @@ Here are a little Overview:
 * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
 * Chart-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
 * Digital & Analog & Chart [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart) 
-### Export Data
+### Export Data (Menue: Wheel in Chart-Display)
 * Chart as DCD - File
 * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
 * Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
-### Import Data
+### Import Data (Menue: Wheel in Chart-Display)
 * Chart as DCD - File
 
   
 
 ***
+First Manual Old 
+***
+
 
 
 # Main Menu
