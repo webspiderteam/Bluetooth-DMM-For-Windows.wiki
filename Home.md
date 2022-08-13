@@ -48,7 +48,7 @@ Here are a little Overview:
 
 
 # [Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu)  
-
+# [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) 
 ***
 First Manual Old 
 ***
