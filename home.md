@@ -65,7 +65,7 @@ Here are a little Overview:
   * ### [Advanced Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings)
     * ### [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ![image](https://user-images.githubusercontent.com/12202733/184493028-671d6437-debe-4072-afed-8225eb3750ec.png)
       * ### [Values](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
-
+* ## [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
 ***
   
 # Help
