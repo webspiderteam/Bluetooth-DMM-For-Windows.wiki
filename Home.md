@@ -6,11 +6,14 @@ Welcome to the Bluetooth-DMM-For-Windows Wiki!
 
 It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DMM)<br> additional to the are official Software packages.
 
-|WINDOWS|ANDROID|iOS|
-|--|--|--|
-|Bluetooth-DMM-For-Windows|BT-DMM|e-Bull|
+|WINDOWS|ANDROID|iOS|Python|
+|--|--|--|--|
+|Bluetooth-DMM-For-Windows|BT-DMM|e-Bull||
 
 ## Bluetooth-DMM-For-Windows is highly configurable.<br>
+
+***
+
 Here are a little Overview:
 
 ### Multiple Languages, first based on Windows System-Language
@@ -34,6 +37,8 @@ Here are a little Overview:
 * Chart as DCD - File
 
   
+
+***
 
 
 # Main Menu
