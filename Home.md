@@ -16,14 +16,24 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 
 Here are a little Overview:
 
-### Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
+
 ### Presets for
 * Autostart
 * Auto-Connect
-* Minimize to Tray
-* App allways on Top
-* Use MQTT
+* Start App allways on Top
 * Save Window-Position
+* Start with activated Data-Chart
+* Start with activated Analog-Display
+
+### Settings for
+* Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
+* Log Raw Data (for Debug)
+* Auto Reconnect 
+* Run on Windows-Startup
+* Set CSV as Default Export (CSV, DCD)
+* Enable MQTT Client
+* Minimize to Tray
+
 ### Views
 * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
 * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
