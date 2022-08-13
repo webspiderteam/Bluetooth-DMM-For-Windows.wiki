@@ -4,7 +4,7 @@
   * ### [View Data Chart](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
   * ### [View Analog Display](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
   * ### [View Always on Top](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/View-Always-on-Top)
-* ## [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ⚙️
+* ## [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-Menue) ⚙️
   * ### [Language](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
   * ### [Startup Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings)
     * ### [Manage Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices)
