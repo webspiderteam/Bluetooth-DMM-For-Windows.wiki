@@ -13,25 +13,25 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 ## Bluetooth-DMM-For-Windows is highly configurable.<br>
 Here are a little Overview:
 
-* Multiple Languages, first based on Windows System-Language
-* Presets for
-  * Autostart
-  * Auto-Connect
-  * Minimize to Tray
-  * App allways on Top
-  * Use MQTT
-  * Save Window-Position
-* Views
-  * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
-  * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
-  * Chart-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
-  * Digital & Analog & Chart [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart)
-* Export Data
-  * Chart as DCD - File
-  * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
-  * Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
-* Import Data
-  * Chart as DCD - File
+### Multiple Languages, first based on Windows System-Language
+### Presets for
+* Autostart
+* Auto-Connect
+* Minimize to Tray
+* App allways on Top
+* Use MQTT
+* Save Window-Position
+### Views
+* Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
+* Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
+* Chart-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
+* Digital & Analog & Chart [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart) 
+### Export Data
+* Chart as DCD - File
+* Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
+* Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
+### Import Data
+* Chart as DCD - File
 
   
 
