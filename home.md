@@ -62,7 +62,7 @@ Here are a little Overview:
   * ### [Language](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
   * ### [Startup Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
   * ### [Advanced Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
-  * ### [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ![image](https://user-images.githubusercontent.com/12202733/184493028-671d6437-debe-4072-afed-8225eb3750ec.png)
+    * ### [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ![image](https://user-images.githubusercontent.com/12202733/184493028-671d6437-debe-4072-afed-8225eb3750ec.png)
 
 # [Manage Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices)
 
