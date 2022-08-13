@@ -7,7 +7,7 @@ Basic MQTT client settings. You can set broker adress, port, SSL Encryption and 
 Also you can select available datas for sending from app <br>
 and you can data order rearange. <br>
 
-[**--> Button Values]**(https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
+[**Button Values**](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
 
 
 
