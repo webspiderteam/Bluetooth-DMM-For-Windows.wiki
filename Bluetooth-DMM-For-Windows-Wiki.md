@@ -1,5 +1,3 @@
-`On Going`
-
 Welcome to the Bluetooth-DMM-For-Windows Wiki!
 
 # What is Bluetooth-DMM-For-Windows?
