@@ -7,4 +7,4 @@
 
 **Please get in touch** if you want to **improve or extend** the language support.
 
-[Back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Home/_edit)
+[Back to Main Page](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Home/wiki)
