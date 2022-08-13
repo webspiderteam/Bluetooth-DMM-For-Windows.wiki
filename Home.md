@@ -47,8 +47,9 @@ Here are a little Overview:
 * Chart as DCD - File
 
 
-# [Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu)  
-# [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) 
+# [Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) ≡
+# [Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings) ⚙️
+# [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings)
 ***
 First Manual Old 
 ***
