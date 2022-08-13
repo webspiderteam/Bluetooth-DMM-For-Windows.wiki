@@ -9,4 +9,4 @@ Basic infos about app
 * Github-Link to this repo
 * Link to [ludwich66](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/commits?author=ludwich66) page 
 
-[back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki)
+[Back to Main Page](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki)
