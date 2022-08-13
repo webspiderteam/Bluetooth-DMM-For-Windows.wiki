@@ -8,7 +8,7 @@
   * ### [Language](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
   * ### [Startup Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings)
     * ### [Manage Device Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices)
-  * ### [Advanced Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings)
+  * ### [Advanced Settings](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Advanced-Settings)
     * ### [MQTT Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
       * ### [Values](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
 * ## [About](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About)
