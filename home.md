@@ -51,9 +51,6 @@ Here are a little Overview:
 <img width="1024" alt="image" src="https://user-images.githubusercontent.com/12202733/184498092-f76e329f-513e-4c6e-baca-784366ec031a.png">
 
 ***
-
-
-***
   
 # Help
 * Disable timeout on BT-DMM's
