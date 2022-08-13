@@ -66,8 +66,6 @@ Here are a little Overview:
 # Help
 * Disable timeout on BT-DMM's
  1. Small DMM [github.com/ludwich66/Bluetooth-DMM/wiki](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)#Timeout_Small_DMM)
-
-https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)#Timeout_Small_DMM
  2. Big DMM
  3. Clamp DMM
  4. Desk DMM
