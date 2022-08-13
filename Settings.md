@@ -1,3 +1,4 @@
-# Settings Menue (Wheel)
-<img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/182187101-eec4a0c7-41f1-4b3f-bd5c-8e1aca67d8a3.png">
+# Settings Menue ⚙️
+![image](https://user-images.githubusercontent.com/12202733/184492825-2f697891-0d62-4ad4-b2cb-18eef6cdaad4.png)
+
 [back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki)
