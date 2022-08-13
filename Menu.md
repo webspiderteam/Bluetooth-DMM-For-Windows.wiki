@@ -23,5 +23,5 @@ Sample screenshots
 
 Languages translated by Google Translate. So there can be incorrect translations please inform us from [Discussions](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/discussions). There is CSV files in [Language CSV files folder](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/tree/master/Language%20csv%20Files) so you can help us to correct these translations. 
 
-[Back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Home/_edit)
+[Back](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Home/wiki)
 
