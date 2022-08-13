@@ -12,8 +12,7 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 
 ***
 
-Here are a little Overview:
-
+Here are a little overview:
 
 ### Presets for
 * Autostart
