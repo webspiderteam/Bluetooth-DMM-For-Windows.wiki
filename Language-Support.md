@@ -1,7 +1,7 @@
 # Language Support
 
-* First setting is based on Windows-System-Settings
-* manuell free selectable
+* First setting is based on Windows-System-Language
+* Language is manually free selectable
 
 ![image](https://user-images.githubusercontent.com/12202733/184476045-d6ccc416-72bf-489f-930c-5d8fab3d3416.png)
 
