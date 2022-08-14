@@ -18,13 +18,9 @@ Supported Devices :<br>
 |ZT-5B     |ZOYI ZT-300AB |BSIDE ZT-5BQ|ZOYI ZT-5566S|
 ||BABATools AD900             |||
 
-
-
-## Bluetooth-DMM-For-Windows is highly configurable.<br>
-
 ***
 
-Here are a little overview:
+## Bluetooth-DMM-For-Windows is highly configurable.<br>Here are a little overview:
 
 ### Presets for
 * Autostart
@@ -36,12 +32,12 @@ Here are a little overview:
 
 ### Settings for
 * Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
-* Log Raw Data (for Debug)
+* Log Raw-Data (for Debug)
 * Auto Reconnect 
 * Run on Windows-Startup
-* Set CSV as Default Export (CSV, DCD)
-* Enable MQTT Client
-* Minimize to Tray
+* Set CSV as default Export-Format (CSV, DCD)
+* Enable MQTT-Client
+* Minimize Applikation to Tray
 
 ### Views
 * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
@@ -59,7 +55,7 @@ Here are a little overview:
 ***
 # Main Menue Structure V1.18
 
-<img width="1024" alt="image" src="https://user-images.githubusercontent.com/12202733/184498092-f76e329f-513e-4c6e-baca-784366ec031a.png">
+<img width="1013" alt="image" src="https://user-images.githubusercontent.com/12202733/184527549-2e02ca8c-4f38-4fe6-9ec8-c7d5001959ae.png">
 
 ***
   
