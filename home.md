@@ -11,7 +11,7 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 # What Multimeter are working with Bluetooth-DMM-For-Windows?
 
 Supported Devices :<br>
-|Small-DMM|Big-DMM|Clamp-DMM|Desk DMM|
+|:Small-DMM|:Big-DMM|Clamp-DMM|Desk DMM|
 |--|--|--|--|
 |Aneng V05B |Aneng 9002    |Aneng ST207 |Aneng AN999S|
 |BSIDE ZT-5B|BSIDE ZT-300AB|            |            |
