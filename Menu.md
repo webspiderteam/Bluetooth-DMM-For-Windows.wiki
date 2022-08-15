@@ -1,15 +1,15 @@
 ## App Menu 
 Menu has basic actions like connecting device, changing view of app and settings e.g.
 
-|1. Menue|2. Menue|
+|Menu| SubMenu(View)|
 |--|--|
 |![image](https://user-images.githubusercontent.com/12202733/184485288-623bdeea-c151-4af6-93c4-e1dc680b55ca.png)|![image](https://user-images.githubusercontent.com/12202733/184488713-d449ac38-4f1e-47dd-988f-e3069970edb4.png)|
 
 Alternate Display Mode:
 
-|1. Menue|2. Menue|
+|Menu|SubMenu(View)|
 |--|--|
-|![image](https://user-images.githubusercontent.com/12202733/184489580-a72725e9-52ac-4499-8d0b-94b8519ed328.png)|![image](https://user-images.githubusercontent.com/12202733/184489803-d033fa9e-32eb-41bf-b0f3-390af0b45512.png)|
+|![image](https://user-images.githubusercontent.com/85828505/184633302-d46685d2-a570-4752-b1e5-f1811c2570f8.png)|![image](https://user-images.githubusercontent.com/85828505/184633566-03293b2b-026c-4971-9088-602377869692.png)|
 
 
 
