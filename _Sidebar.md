@@ -1,3 +1,4 @@
+# [Home](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki) ≡
 # [Main Menu](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu) ≡
 * ## [Connect to Device](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker)
 * ## [View](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu)
