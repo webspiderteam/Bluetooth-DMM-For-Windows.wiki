@@ -13,7 +13,7 @@ It's a Windows Software to receive data from Bluetooth Digital-Multimeter (BT-DM
 Supported Devices :<br>
 |Brand|Small-DMM|Big-DMM|Clamp-DMM|Desk-DMM|
 |:--|:--|:--|:--|:--|
-|Aneng | V05B  | 9002     | ST207  | AN999S |
+|Aneng | V05B  | AN9002     | ST207  | AN999S |
 |BSIDE | ZT-5B | ZT-300AB | ZT-5BQ |        |
 | ZOYI | ZT-5B | ZT-300AB | ZT-5BQ |ZT-5566S|
 |BABATools |   |AD900     |        |        |
