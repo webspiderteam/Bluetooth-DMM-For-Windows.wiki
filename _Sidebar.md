@@ -1,5 +1,5 @@
-<details open><summary><h2><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Wiki Home</a></h2></summary>
-<ul><h3><details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Home</a></summary>
+<h3><details open><summary><h2><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Wiki Home</a></h2></summary>
+<ul><details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Home</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#bluetooth-dmm-for-windows-is-highly-configurablehere-are-a-little-overview">Bluetooth- DMM-For-Windows is highly configurable.Here are a little overview:</a></li>
@@ -23,7 +23,7 @@
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog">Standard with Analog</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart">Full View</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/View-Always-on-Top">View Always on Top</a></li></ul></details>
-<details li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About">About</a></summary></details>
+<details li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About">About</a></summary></details></ul></details></h3>
 <!--<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX">Bluetooth DMMfor Windows INDEX</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li></ul></details>
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker">Device Picker</a></summary>
