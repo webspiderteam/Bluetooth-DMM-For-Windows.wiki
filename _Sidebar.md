@@ -23,7 +23,7 @@
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog">Standard with Analog</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart">Full View</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/View-Always-on-Top">View Always on Top</a></li></ul></details>
-<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About">About</a></summary></details>
+<details li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About">About</a></summary></details>
 <!--<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX">Bluetooth DMMfor Windows INDEX</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li></ul></details>
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Device-Picker">Device Picker</a></summary>
