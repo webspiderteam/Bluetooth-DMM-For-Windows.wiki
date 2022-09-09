@@ -22,6 +22,8 @@ Supported Devices :<br>
 
 ## Bluetooth-DMM-For-Windows is highly configurable.<br>Here are a little overview:
 
+[Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings) with
+
 ### Presets for
 * Autostart
 * Auto-Connect
@@ -31,7 +33,6 @@ Supported Devices :<br>
 * Start with activated Analog-Display
 
 ### Settings for
-[Settings Menues](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings)
 * Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
 * Log Raw-Data (for Debug)
 * Auto Reconnect 
@@ -40,7 +41,7 @@ Supported Devices :<br>
 * Enable MQTT-Client
 * Minimize Application to Tray
 
-### Views
+### View Settings
 * Digital-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view)
 * Analog-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog)
 * Chart-Display [Picture](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart)
