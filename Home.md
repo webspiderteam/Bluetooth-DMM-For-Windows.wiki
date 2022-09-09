@@ -51,7 +51,7 @@ Supported Devices :<br>
 ### Export Data (Menu: Wheel Icon in Chart-Display)
 * Chart as DCD - File
 * Measurement as [CSV - File](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Export-CSV)
-* Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT)
+* Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
 ### Import Data (Menu: Wheel Icon in Chart-Display)
 * Chart as DCD - File
 
