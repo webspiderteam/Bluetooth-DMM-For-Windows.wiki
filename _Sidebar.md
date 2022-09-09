@@ -10,7 +10,7 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#import-data-menu-wheel-icon-in-chart-display">Import Data (Menu: Wheel Icon in Chart-Display)</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#main-menu-structure-v118">Main Menu Structure V1.18</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#help">Help</a></li></ul></details>
-<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings">Settings ⚙️</a></summary>
+<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">Settings ⚙️</a></summary>
 	<ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings">Startup Settings Menu </a></summary>
 	    <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></summary></li></ul>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Advanced-Settings">Advanced Settings Menu</a></li>
