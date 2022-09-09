@@ -31,6 +31,7 @@ Supported Devices :<br>
 * Start with activated Analog-Display
 
 ### Settings for
+[Settings Menues](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
 * Multiple Languages, first based on Windows System-Language [Details](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Language-Support)
 * Log Raw-Data (for Debug)
 * Auto Reconnect 
