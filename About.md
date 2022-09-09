@@ -1,7 +1,7 @@
 # About
 Basic infos about app
 
-![image](https://user-images.githubusercontent.com/12202733/184503257-4b3b042b-e934-4dc1-bfa4-f9c18357083b.png)
+![image](https://user-images.githubusercontent.com/12202733/189419682-8ee29014-95ab-43d5-b3f5-dfb9ae634cd3.png)
 
 * Program Name
 * Creator 
