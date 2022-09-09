@@ -17,7 +17,7 @@
             <li><details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT">Settings MQTT</a></summary>
 <ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format">Settings MQTTData Values Format</a></li></ul></details>
 </ul></details>
-<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings">Views</a></summary>
+<details><summary>Views</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view">Standard view</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart">Standard with Chart</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog">Standard with Analog</a></li>
