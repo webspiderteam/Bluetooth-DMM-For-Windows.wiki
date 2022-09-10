@@ -1,5 +1,4 @@
-
-<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">**Home**</a></summary>
+<details><summary>Home</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#bluetooth-dmm-for-windows-is-highly-configurablehere-are-a-little-overview">Bluetooth- DMM-For-Windows is highly configurable.Here are a little overview:</a></li>
