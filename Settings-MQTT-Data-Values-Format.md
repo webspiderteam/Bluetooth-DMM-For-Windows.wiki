@@ -2,11 +2,11 @@
 
 ![image](https://user-images.githubusercontent.com/12202733/189420812-ffda8fa0-8ced-4d41-b842-f899966e2474.png)
 
-1. Logdata over MQTT  (implementation 12-08-2022)
+1. Logdata over MQTT
 
 |Key|Examp.Value|Values|
 |--|--|--|
-|Time:|"8/1/2022 9:36:41"|--|
+|Time:|"10/9/2022 9:36:41"|--|
 |Device:|"Aneng V05B"|DeviceName, myDeviceName|
 |Value(string):|"11.56"|Numbers, "Auto", ".OL", "EF"|
 |Range:|"MΩ"|mV, V, µA, mA, A, Ω, kΩ, MΩ, nF, µF, mF , Hz, kHz, MHz, °C, °F|
