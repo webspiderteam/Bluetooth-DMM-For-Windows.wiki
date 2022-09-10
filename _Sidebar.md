@@ -8,7 +8,7 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#views">Views</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#export-data-menu-wheel-icon-in-chart-display">Export Data (Menu: Wheel Icon in Chart-Display)</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#import-data-menu-wheel-icon-in-chart-display">Import Data (Menu: Wheel Icon in Chart-Display)</a></li>
-		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#main-menu-structure-v1.22">Main Menu Structure V1.22</a></li>
+		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#main-menu-structure-v122">Main Menu Structure V1.22</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#help">Help</a></li></ul></details>
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">Settings ⚙️</a></summary>
 	<ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings">Startup Settings Menu </a></summary>
