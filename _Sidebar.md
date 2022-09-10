@@ -1,3 +1,4 @@
+**INDEX**
 <details><summary>Home</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
