@@ -16,9 +16,9 @@
 <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Startup-Settings">Startup Settings</a>
     <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></ul>
 <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Advanced-Settings">Advanced Settings</a>
-
 <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#View-Settings">View Settings</a></summary>
 <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#MQTT-Settings">MQTT Settings</a></summary>
+<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Updates">Updates</a></summary>
 	</li></ul>
           </ul></details>
 </ul></details>
