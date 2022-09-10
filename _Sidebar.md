@@ -1,6 +1,6 @@
-<h3><details open><summary><h2><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Wiki Home</a></h2></summary>
-<ul><details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Home</a></summary>
-	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
+
+<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Home</a></summary>
+	<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#bluetooth-dmm-for-windows-is-highly-configurablehere-are-a-little-overview">Bluetooth- DMM-For-Windows is highly configurable.Here are a little overview:</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#presets-for">Presets for</a></li>
@@ -22,6 +22,7 @@
 	</li></ul>
           </ul></details>
 </ul></details>
+
 <details><summary>Views</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view">Standard view</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart">Standard with Chart</a></li>
