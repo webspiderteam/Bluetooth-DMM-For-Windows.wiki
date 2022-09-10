@@ -13,7 +13,7 @@
 |Current:|""|null, AC, DC|
 |BaseValue(double):|"11560000"|Numbers|
 |BaseSym:|"Ω"|SI-Base Units: V, A, Ω, F, °C, °F|
-|Symbols:|""|AutoRange, Batterie, BUZZ(er), DIODE, HV(HighVoltageArrow), INRUSH, MAX, MIN, REL, PEEK, TrueRMS|
+|Symbols:|""|AutoRange, Battery, BUZZ(er), DIODE, HV(HighVoltageArrow), INRUSH, MAX, MIN, REL, PEEK, TrueRMS|
 
 
 Also you can select available datas for sending from app and you can data order rearange. <br>
