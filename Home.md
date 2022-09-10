@@ -57,13 +57,13 @@ Supported Devices :<br>
 
 
 ***
-# Main Menu Structure V1.22
+### Main Menu Structure V1.22
 
 <img width="1090" alt="image" src="https://user-images.githubusercontent.com/12202733/189439197-e8fefd9d-00dd-403b-bf8c-cd7f48d49039.png">
 
 ***
   
-# Help
+### Help
 * Disable timeout on BT-DMM's
  1. Small DMM [github.com/ludwich66/Bluetooth-DMM/wiki](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)#Timeout_Small_DMM)
  2. Big DMM
