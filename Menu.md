@@ -6,7 +6,7 @@ Menu has basic actions like connecting device, changing view of app and settings
 |![image](https://user-images.githubusercontent.com/12202733/189418818-ff6750b5-240e-442d-8003-45ba674c2079.png)|![image](https://user-images.githubusercontent.com/12202733/189418928-175c3134-d415-4e48-ac9b-6cdab6e88da0.png)|
 
 Alternate Display Mode:
-
+(to activate - hold Strg + click Settings)
 |Menu|SubMenu(View)|
 |--|--|
 |![image](https://user-images.githubusercontent.com/12202733/189418454-deb996b6-7fd5-4109-a81e-5e68e3012591.png)|![image](https://user-images.githubusercontent.com/12202733/189418677-c410a19b-1a7e-4242-b495-90263269f6fc.png)|
