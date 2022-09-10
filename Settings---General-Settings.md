@@ -1,6 +1,6 @@
 # General Settings
 
-|||
+||Details|
 |--|--|
 | ![image](https://user-images.githubusercontent.com/12202733/189389404-87ae1748-9878-4fd6-a0cf-ae1cd4d659c4.png) | ![image](https://user-images.githubusercontent.com/12202733/189403930-c1fdd226-caf8-4ede-9e29-215cb9861c2b.png) |
 
