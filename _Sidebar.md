@@ -1,6 +1,6 @@
 
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki">Home</a></summary>
-	<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
+	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#bluetooth-dmm-for-windows-is-highly-configurablehere-are-a-little-overview">Bluetooth- DMM-For-Windows is highly configurable.Here are a little overview:</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#presets-for">Presets for</a></li>
@@ -10,25 +10,22 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#import-data-menu-wheel-icon-in-chart-display">Import Data (Menu: Wheel Icon in Chart-Display)</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#main-menu-structure-v122">Main Menu Structure V1.22</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#help">Help</a></li></ul></details>
-
-<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">Settings ⚙️</a>
-<ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#General-Settings">General Settings</a>
-<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Startup-Settings">Startup Settings</a>
-    <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></ul>
-<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Advanced-Settings">Advanced Settings</a>
-<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#View-Settings">View Settings</a></summary>
-<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#MQTT-Settings">MQTT Settings</a></summary>
-<li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Updates">Updates</a></summary>
-	</li></ul>
-          </ul></details>
-</ul></details>
-
+<details><summary>Settings ⚙️</a></summary>
+  <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#General-Settings">General Settings</a></li>
+  <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Startup-Settings">Startup Settings</a></li>
+    <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></li></ul>
+  <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Advanced-Settings">Advanced Settings</a></li>
+  <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#View-Settings">View Settings</a></summary></li>
+  <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#MQTT-Settings">MQTT Settings</a></summary></li>
+  <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Updates">Updates</a></summary></li>
+    </ul></details>
 <details><summary>Views</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view">Standard view</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-Chart">Standard with Chart</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog">Standard with Analog</a></li>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Standard-view---analog---chart">Full View</a></li>
-            <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/View-Always-on-Top">View Always on Top</a></li></ul></details>
+            <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/View-Always-on-Top">View Always on Top</a></li>
+        </ul></details>
 <details li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/About">About</a></summary></details></ul></details></h3>
 <!--<details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX">Bluetooth DMMfor Windows INDEX</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Bluetooth-DMM-for-Windows-INDEX#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li></ul></details>
