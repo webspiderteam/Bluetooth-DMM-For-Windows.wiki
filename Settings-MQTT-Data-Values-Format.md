@@ -11,6 +11,7 @@
 |Value(string):|"11.56"|Numbers, "Auto", ".OL", "EF"|
 |Range:|"MΩ"|mV, V, µA, mA, A, Ω, kΩ, MΩ, nF, µF, mF , Hz, kHz, MHz, °C, °F|
 |Current:|""|null, AC, DC|
+|Value(float):|"11.560000"|Numbers|
 |BaseValue(double):|"11560000"|Numbers|
 |BaseSym:|"Ω"|SI-Base Units: V, A, Ω, F, °C, °F|
 |Symbols:|""|AutoRange, Battery, BUZZ(er), DIODE, HV(HighVoltageArrow), INRUSH, MAX, MIN, REL, PEEK, TrueRMS|
