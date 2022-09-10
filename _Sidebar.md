@@ -13,11 +13,11 @@
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">Settings ⚙️</a></summary>
 https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings
         <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">General Settings</a>/summary>
-        <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---Startup-Settings">Startup Settings</a></summary>
-        <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---Advanced-Settings">Advanced Settings</a></summary>
+        <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---Startup-Settings">Startup Settings</a>/summary>
+        <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---Advanced-Settings">Advanced Settings</a>/summary>
         <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---View-Settings">View Settings</a></summary>
 	<ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---MQTT-Settings">MQTT Settings</a></summary>
-	    <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></summary></li></ul>
+	<ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></summary></li></ul>
             <li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings">Settings Menu</a></li>
             <li><details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT">Settings MQTT</a></summary>
 <ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format">Settings MQTTData Values Format</a></li></ul></details>
