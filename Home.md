@@ -22,9 +22,9 @@ Supported Devices :<br>
 
 ## Bluetooth-DMM-For-Windows is highly configurable.<br>Here are a little overview:
 
-[Main Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu)
+[Main Menu](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu)
 
-[Settings Menue](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings) with
+[Settings Menu](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings) with
 
 ### Presets for
 * Autostart
