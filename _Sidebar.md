@@ -11,7 +11,7 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#main-menu-structure-v122">Main Menu Structure V1.22</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#help">Help</a></li></ul></details>
 <details><summary>Settings ⚙️</a></summary>
- <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu">Main Menue</a></li>
+ <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu">Main Menu</a></li>
   <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#General-Settings">General Settings</a></li>
   <li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings---General-Settings#Startup-Settings">Startup Settings</a></li>
     <ul><li><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Manage-Known-Devices">Manage Known Devices</a></li></ul>
@@ -40,8 +40,8 @@
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu#app-menu">App Menu</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Menu#app-also-has-multilanguage-support">App also has multilanguage support.</a></li></ul></details>
 <details><summary><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE">OLD SAMPLE</a></summary>
-	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#main-menue-">Main Menue ≡</a></li>
-		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#connect-to-device-menue">Connect to Device Menue</a></li>
+	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#main-menue-">Main Menu ≡</a></li>
+		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#connect-to-device-menue">Connect to Device Menu</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#view">View</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#view-data-chart">View Data Chart</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#view-analog-display">View Analog Display</a></li>
@@ -49,9 +49,9 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#settings-menue-%EF%B8%8F">Settings Menue ⚙️</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#language">Language</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#startup-settings">Startup Settings</a></li>
-		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#manage-device-menue">Manage Device Menue</a></li>
+		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#manage-device-menue">Manage Device Menu</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#advanced-settings">Advanced Settings</a></li>
-		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#mqtt-settings-menue-">MQTTSettings Menue</a></li>
+		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#mqtt-settings-menue-">MQTTSettings Menu</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#values">Values</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#about">About</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#main-menu">Main Menu</a></li>
