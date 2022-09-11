@@ -1,5 +1,5 @@
 **INDEX**
-<h4><details><summary>Home</a></summary>
+<h3><details><summary>Home</a></summary>
 	<ul><li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#what-is-bluetooth-dmm-for-windows">What is Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#which-multimeters-are-working-with-bluetooth-dmm-for-windows">Which Multimeters are working with Bluetooth- DMM-For-Windows?</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki#bluetooth-dmm-for-windows-is-highly-configurablehere-are-a-little-overview">Bluetooth- DMM-For-Windows is highly configurable.Here are a little overview:</a></li>
@@ -60,5 +60,5 @@
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#connect-to-device">Connect to device</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#configure-views">Configure views</a></li>
 		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#configure-data-chart-and-export-data">Configure data chart and export-data</a></li>
-		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#help">Help</a></li></ul></details> --></h4>
+		<li><a href="/webspiderteam/Bluetooth-DMM-For-Windows/wiki/OLD-SAMPLE#help">Help</a></li></ul></details> --></h3>
 
