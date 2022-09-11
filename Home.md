@@ -59,7 +59,8 @@ Supported Devices :<br>
 ***
 ### Main Menu Structure V1.22
 
-<img width="1090" alt="image" src="https://user-images.githubusercontent.com/12202733/189439197-e8fefd9d-00dd-403b-bf8c-cd7f48d49039.png">
+<img width="1066" alt="image" src="https://user-images.githubusercontent.com/12202733/189530096-384e0363-4f90-4a50-b406-1eefbfa72093.png">
+
 
 ***
   
