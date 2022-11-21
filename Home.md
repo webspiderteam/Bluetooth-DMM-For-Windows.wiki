@@ -54,7 +54,8 @@ Supported Devices :<br>
 * Measurement as [MQTT(JSON)](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Settings-MQTT-Data-Values-Format)
 ### Import Data (Menu: Wheel Icon in Chart-Display)
 * Chart as DCD - File
-
+### Remote-Features
+https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Remote-Features
 
 ***
 ### Main Menu Structure V1.22
