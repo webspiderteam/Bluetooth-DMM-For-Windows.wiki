@@ -55,7 +55,18 @@ Supported Devices :<br>
 ### Import Data (Menu: Wheel Icon in Chart-Display)
 * Chart as DCD - File
 ### Remote-Features
-https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Remote-Features
+Switch Ranges via Software on DMM
+* AUTO
+* °C
+* °F
+* Capacity
+* Diode / Buzzer
+* NCV
+* Hz
+* HOLD (unsolved)
+* ZERO Capacity (unsolved)
+
+[Details Remote](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Remote-Features)  
 
 ***
 ### Main Menu Structure V1.22
