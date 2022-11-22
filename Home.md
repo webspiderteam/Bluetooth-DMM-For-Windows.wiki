@@ -67,6 +67,7 @@ Switch Ranges via Software on DMM
 * ZERO Capacity (unsolved)
 
 [Details Remote](https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/wiki/Remote-Features)  
+![71px0w](https://user-images.githubusercontent.com/12202733/203297049-c29c395d-e707-48c1-ba53-bf18c99da46c.gif)
 
 ***
 ### Main Menu Structure V1.22
