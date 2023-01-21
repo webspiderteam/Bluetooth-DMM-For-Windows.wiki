@@ -70,10 +70,9 @@ Switch Ranges via Software on DMM
 ![71px0w](https://user-images.githubusercontent.com/12202733/203297049-c29c395d-e707-48c1-ba53-bf18c99da46c.gif)
 
 ***
-### Main Menu Structure V1.22
 
-<img width="1066" alt="image" src="https://user-images.githubusercontent.com/12202733/189530096-384e0363-4f90-4a50-b406-1eefbfa72093.png">
-
+### Main Menu Structure V1.24
+![image](https://user-images.githubusercontent.com/12202733/213880753-e8a3b470-c03d-4b47-97b8-0c927903f187.png)
 
 ***
   
